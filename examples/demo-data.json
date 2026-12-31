@@ -1,0 +1,99 @@
+{
+  "advisories": {
+    "pkg:pypi/demo-web@1.0.0": [
+      {
+        "id": "EXAMPLE-1",
+        "aliases": [],
+        "summary": "Synthetic: critical flaw in a direct dependency",
+        "database_specific": {
+          "severity": "CRITICAL"
+        },
+        "affected": [
+          {
+            "package": {
+              "name": "demo-web"
+            },
+            "ranges": [
+              {
+                "type": "ECOSYSTEM",
+                "events": [
+                  {
+                    "introduced": "0"
+                  },
+                  {
+                    "fixed": "1.0.1"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "pkg:pypi/demo-parser@2.0.0": [
+      {
+        "id": "EXAMPLE-2",
+        "aliases": [
+          "EXAMPLE-CVE"
+        ],
+        "summary": "Synthetic: exploited flaw two levels deep",
+        "database_specific": {
+          "severity": "MODERATE"
+        },
+        "affected": [
+          {
+            "package": {
+              "name": "demo-parser"
+            },
+            "ranges": [
+              {
+                "type": "ECOSYSTEM",
+                "events": [
+                  {
+                    "introduced": "0"
+                  },
+                  {
+                    "fixed": "2.1.0"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "EXAMPLE-3",
+        "aliases": [
+          "EXAMPLE-CVE"
+        ],
+        "summary": "Same flaw, second database",
+        "database_specific": {
+          "severity": "HIGH"
+        },
+        "affected": [
+          {
+            "package": {
+              "name": "demo-parser"
+            },
+            "ranges": [
+              {
+                "type": "ECOSYSTEM",
+                "events": [
+                  {
+                    "introduced": "0"
+                  },
+                  {
+                    "fixed": "2.1.0"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "kev": [
+    "EXAMPLE-CVE"
+  ]
+}

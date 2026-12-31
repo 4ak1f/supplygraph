@@ -1,0 +1,26 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "metadata": {
+    "component": {
+      "bom-ref": "app",
+      "name": "demo-app"
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "jinja2",
+      "name": "jinja2",
+      "version": "2.10",
+      "purl": "pkg:pypi/jinja2@2.10"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "app",
+      "dependsOn": [
+        "jinja2"
+      ]
+    }
+  ]
+}
